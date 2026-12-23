@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A1top1A — сайт переехал</title><meta name="robots" content="noindex">
+<link rel="canonical" href="https://a1top1a.com/">
+<script>
+/* The site moved to a1top1a.com. Before sending the visitor there, this page hands over what the old address kept
+   in the browser (the scroll's finds, seals, read sheets), since a browser keeps such things per address. */
+(function () {
+	var g = function (k) { try { return JSON.parse(localStorage.getItem(k) || '[]'); } catch (e) { return []; } };
+	var d = { f: g('zfound'), s: g('zseals'), r: g('zread'), p: !!localStorage.getItem('zprize'), e: localStorage.getItem('zfoundEpoch') || undefined };
+	var to = 'https://a1top1a.com' + location.pathname + location.search;
+	if (d.f.length || d.s.length || d.r.length || d.p) to += '#zmove=' + btoa(unescape(encodeURIComponent(JSON.stringify(d)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+	location.replace(to);
+})();
+</script>
+<style>body{background:#0b0a10;color:#e9e4d8;font:18px/1.5 system-ui,sans-serif;display:grid;place-items:center;min-height:90vh;margin:0;text-align:center}a{color:#f4c95d}</style>
+</head><body><p>Сайт переехал: <a href="https://a1top1a.com">a1top1a.com</a></p></body></html>
